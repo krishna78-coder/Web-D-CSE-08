@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <h2 align="center">Student Registration Form</h2>
+  <hr>
+  <form action="exp5_submit.html" method="post">
+    <p><label for="name">Full Name:</label> <input type="text" id="name" name="name" placeholder="Enter your full name" required></p>
+    <p><label for="email">Email:</label> <input type="email" id="email" name="email" placeholder="Enter valid email address" required></p>
+    <p><label for="pass">Password:</label> <input type="password" id="pass" name="password" placeholder="Enter password" required></p>
+    <p>Gender:
+      <input type="radio" id="m" name="gender" value="male" required> <label for="m">Male</label>
+      <input type="radio" id="f" name="gender" value="female"> <label for="f">Female</label>
+      <input type="radio" id="o" name="gender" value="other"> <label for="o">Other</label></p>
+    <p><label for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select Course --</option><option>CSE</option><option>IT</option><option>ECE</option><option>EN</option>
+      </select></p>
+    <p><label for="phone">Contact No:</label> <input type="tel" id="phone" name="phone" placeholder="Enter phone number" pattern="[0-9]{10}" title="10 digit number" required></p>
+    <p><label for="addr">Address:</label><br><textarea id="addr" name="address" rows="3" cols="35" placeholder="Enter your address"></textarea></p>
+    <input type="submit" value="Register"> <input type="reset" value="Clear">
+  </form>
+  <hr>
+  <p align="center">&copy; 2026 Student Registration Portal</p>
+</body>
+</html>
