@@ -1,0 +1,36 @@
+header {
+  display: block;
+  background: lightgray;
+  text-align: center;
+  padding: 14px;
+}
+
+span {
+  display: inline;
+  color: red;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+a {
+  text-decoration: none;
+  padding: 6px 10px;
+}
+
+.main-menu a {
+  display: inline-block;
+  background: lightblue;
+  margin-right: 6px;
+}
+
+.user-menu a {
+  float: left;
+  background: lightgreen;
+  margin-right: 8px;
+}
+
+footer {
+  clear: both;
+}
