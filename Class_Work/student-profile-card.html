@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: #c4ecf2;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color: #3d4654;
+    }
+
+    h1 {
+      background: #5b4358;
+      color: #fff;
+      font-size: 1.5rem;
+      padding: 8px 22px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 360px;
+      background: #f2fcfc;
+      padding: 22px 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(30, 90, 110, 0.18);
+      text-align: center;
+    }
+
+    .photo {
+      width: 150px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 14px;
+      background: #bfe3e6;
+    }
+
+    h2 {
+      background: #66506a;
+      color: #fff;
+      font-size: 1.4rem;
+      padding: 8px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+
+    .details {
+      list-style: none;
+      text-align: left;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #c5d9de;
+    }
+
+    .details li {
+      display: flex;
+      gap: 14px;
+      padding: 7px 4px;
+      overflow-wrap: anywhere;
+    }
+
+    h3 {
+      background: #cbe3ee;
+      font-size: 1.1rem;
+      padding: 8px;
+      border-radius: 8px;
+      margin: 16px 0 10px;
+    }
+
+    .about {
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Student Profile Card</h1>
+
+  <div class="card">
+    <img class="photo" src="photo.jpg" alt="Photo of Krishna Ruhela">
+
+    <h2>Krishna Ruhela</h2>
+
+    <ul class="details">
+      <li><span aria-hidden="true">🪪</span> Roll No: 2026B01010489</li>
+      <li><span aria-hidden="true">🎓</span> Branch: CSE</li>
+      <li><span aria-hidden="true">✉️</span> Email: krishnaruhella78@example.com</li>
+    </ul>
+
+    <h3>About Me</h3>
+    <p class="about">Passionate about coding and learning new technologies.</p>
+  </div>
+
+</body>
+</html>
