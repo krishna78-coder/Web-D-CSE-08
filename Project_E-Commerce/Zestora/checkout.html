@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zestora online shopping project demonstration">
+  <title>Checkout | Zestora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="topline"><span>Thoughtful finds. Fair prices. Everyday essentials.</span><span>Free delivery on demo orders over ₹999</span></div>
+  <div class="header-main wrap">
+    <a class="wordmark" href="index.html" aria-label="Zestora home"><span class="mark">z</span><span>Zestora<small>good finds, made simple</small></span></a>
+    <form class="search" action="index.html#shop" role="search">
+      <label class="sr-only" for="site-search">Search products</label>
+      <input id="site-search" type="search" placeholder="Search products, brands and more">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <div class="header-links">
+      <a href="dashboard.html"><span class="mini-icon">♙</span><span>Account</span></a>
+      <a href="wishlist.html"><span class="mini-icon">♡</span><span>Wishlist</span></a>
+      <a href="cart.html"><span class="mini-icon">▢</span><span>Cart</span></a>
+    </div>
+  </div>
+  <nav class="main-nav"><div class="wrap nav-inner"><a href="index.html#shop" class="">Shop</a><a href="index.html#categories" class="">Categories</a><a href="offers.html" class="">Offers</a><a href="compare.html" class="">Compare</a><a href="support.html" class="">Help</a><a class="nav-right" href="tracking.html">Track an order →</a></div></nav>
+</header>
+<main>
+<section class="page-intro wrap"><p class="eyebrow">ALMOST THERE</p><h1>Checkout</h1><p>Complete this sample checkout to see the order confirmation page.</p></section>
+<section class="wrap checkout-layout">
+  <form class="checkout-form" action="order-success.html" method="get">
+    <div class="form-section"><span class="step">01</span><div><h2>Contact details</h2><p>Use sample information for this demonstration.</p></div>
+      <label>Full name<input type="text" placeholder="e.g. Aanya Sharma" required></label>
+      <label>Email address<input type="email" placeholder="you@example.com" required></label>
+      <label>Mobile number<input type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+    </div>
+    <div class="form-section"><span class="step">02</span><div><h2>Delivery address</h2><p>Where should the sample order go?</p></div>
+      <label>Address<input type="text" placeholder="House number, street and area" required></label>
+      <div class="form-two"><label>City<input type="text" placeholder="City" required></label><label>PIN code<input type="text" placeholder="6-digit PIN" pattern="[0-9]{6}" required></label></div>
+    </div>
+    <div class="form-section"><span class="step">03</span><div><h2>Payment method</h2><p>This selection is for display only. No payment is processed.</p></div>
+      <label class="radio-row"><input type="radio" name="payment" value="upi" checked> UPI</label>
+      <label class="radio-row"><input type="radio" name="payment" value="card"> Credit or debit card</label>
+      <label class="radio-row"><input type="radio" name="payment" value="cod"> Cash on delivery</label>
+    </div>
+    <button class="btn btn-primary full" type="submit">Place demo order · ₹31,485</button>
+    <p class="demo-note">Submitting opens a sample confirmation page. No details are stored, no payment is taken and no real order is created.</p>
+  </form>
+  <aside class="summary-card"><h2>Your order</h2><div><span>WH-1000XM5 Headphones × 1</span><strong>₹22,490</strong></div><div><span>MX Master 3S Mouse × 1</span><strong>₹8,995</strong></div><hr><div><span>Delivery</span><strong class="green">FREE</strong></div><div class="total"><span>Total</span><strong>₹31,485</strong></div><p class="secure-note">♧ Demo checkout · Secure payment is not connected</p></aside>
+</section></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand"><a class="wordmark light" href="index.html"><span class="mark">z</span><span>Zestora<small>good finds, made simple</small></span></a><p>A student-built shopping experience with a focus on useful products, clear information and easy navigation.</p></div>
+    <div><h4>Shop</h4><a href="index.html#shop">All products</a><a href="index.html#categories">Categories</a><a href="offers.html">Current offers</a><a href="compare.html">Compare products</a></div>
+    <div><h4>Your account</h4><a href="dashboard.html">My Zestora</a><a href="wishlist.html">Wishlist</a><a href="cart.html">Shopping cart</a><a href="tracking.html">Order tracking</a></div>
+    <div><h4>Need a hand?</h4><a href="support.html">Help centre</a><a href="feedback.html">Send feedback</a><a href="support.html#returns">Returns information</a><a href="support.html#contact">Contact</a></div>
+  </div>
+  <div class="wrap footer-bottom"><span>© 2027 Zestora. Student project demonstration.</span><span>Prices and order details are sample data, not live offers.</span></div>
+</footer>
+<a class="feedback-float" href="feedback.html">✎ <span>Feedback</span></a>
+</body>
+</html>
